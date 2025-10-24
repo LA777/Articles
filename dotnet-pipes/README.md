@@ -1,6 +1,6 @@
 # C# .NET Pipes
 
-For 12 years working as a Full Stack software developer, I have never used Pipes in the commercial projects. Nevertheless, I have used Pipes in my Pet projects for Console applications.
+It's interesting that throughout my 12 years of Full Stack software development in commercial projects, Pipes have never come into play. My experience with them is confined to their utility in communication within my pet console applications.
 Pipes are used to communication between Processes and standalone applications. Also, Pipes can be used for communication between threads. Moreover, Pipes can be used for communication via network.
 There are two types of Pipes: Anonymous pipes and Named Pipes. Anonymous pipes require less overhead than named pipes but offer limited services. Anonymous pipes are useful for communication between threads, or between parent and child processes where the pipe handles can be easily passed to the child process when it is created.
 
@@ -90,7 +90,7 @@ Let's illustrate how to use anonymous pipes to enable communication between a pa
 <details>
   <summary>Server Application</summary>
 
-https://github.com/LA777/Articles/blob/0db3034cd4710d4d8e2b6ac7ada73ba181116200/dotnet-pipes/src/AnonymousPipesInterprocess/ServerApp/Program.cs#L1-L80
+https://github.com/LA777/Articles/blob/8430eda219b72cfcfff8e080c33006cb79d1630c/dotnet-pipes/src/AnonymousPipesInterprocess/ServerApp/Program.cs#L1-L80
 
 </details>
 

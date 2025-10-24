@@ -1,0 +1,92 @@
+/*
+ * This padding sets alignment of the nested nodes.
+ */
+ .example-tree .mat-nested-tree-node div[role=group] {
+  padding-left: 40px;
+}
+
+/*
+ * Padding for leaf nodes.
+ * Leaf nodes need to have padding so as to align with other non-leaf nodes
+ * under the same parent.
+ */
+.example-tree div[role=group] > .mat-nested-tree-node {
+  padding-left: 40px;
+}
+
+.example-tree-node {
+  display: block;
+  line-height: 40px;
+}
+
+.mat-tree {
+  width: 500px; /* Adjust width as needed */
+  border-right: 1px solid #ccc; /* Optional separator */
+  overflow-y: auto; /* Add scroll if content overflows */
+}
+
+.example-tree-invisible {
+  display: none;
+}
+
+.example-tree ul,
+.example-tree li {
+  margin-top: 0;
+  margin-bottom: 0;
+  list-style-type: none;
+}
+
+.example-tree-node {
+  padding-left: 0px;
+  margin-left: 0px;
+}
+
+.example-tree-node .example-tree-node {
+  /* padding-left: 40px; */
+  margin-left: 30px;
+}
+
+.example-toggle {
+  /* vertical-align: middle; */
+}
+
+
+.mat-tree-node {
+  /* display: block; */
+  line-height: 40px;
+  /* padding-left: 40px; */
+  max-height: 20px;
+}
+
+.mat-nested-tree-node {
+   /* padding-left: 40px; */
+   display: block;
+   /* margin-left: 80px; */
+   /* text-align: left; */
+}
+
+.mat-tree-node .mat-tree-node {
+  /* padding-left: 40px; */
+  /* display: block; */
+  margin-left: 30px;
+  /* text-align: left; */
+}
+
+
+.leaf-tree {
+  text-align: left;
+  margin-left: 35px;
+}
+
+.mat-icon-rtl-mirror {
+  max-height: 16px;
+  max-width: 20px;
+  line-height: 18px;
+}
+
+.expandable-tree-item-button {
+  max-height: 24px;
+  max-width: 24px;
+  padding: 0px;
+}
+

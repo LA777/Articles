@@ -1,0 +1,18 @@
+<p>tree works!</p>
+
+<mat-tree [dataSource]="dataSource" [treeControl]="treeControl" class="example-tree">
+  <mat-tree-node *matTreeNodeDef="let node; when: hasNestedChild" matTreeNodePadding>
+    <button mat-icon-button matTreeNodeToggle [attr.aria-label]="'toggle ' + node.name">
+      <mat-icon>
+        {{treeControl.isExpanded(node) ? 'expand_more' : 'chevron_right'}}
+      </mat-icon>
+    </button>
+    <mat-icon>folder</mat-icon>
+    {{node.name}}
+  </mat-tree-node>
+
+  <mat-tree-node *matTreeNodeDef="let node" matTreeNodePadding>
+    <mat-icon>insert_drive_file</mat-icon>
+    {{node.name}}
+  </mat-tree-node>
+</mat-tree>
